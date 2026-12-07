@@ -1,1 +1,1 @@
-JavaScript, Python, HTML, TypeScript, CSS, Shell, Lua, PLSQL, Dockerfile
+JavaScript, Python, TypeScript, HTML, CSS, Shell, Lua, PLSQL, Dockerfile
